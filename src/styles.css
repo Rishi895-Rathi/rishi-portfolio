@@ -606,6 +606,14 @@ html { scroll-behavior: smooth; }
 }
 
 /* ═══════════════════════════════════════════════
+   ACHIEVEMENTS PENDULUM STAGE
+═══════════════════════════════════════════════ */
+.pd-glow {
+  background:
+    radial-gradient(circle at 50% 48%, rgba(255, 255, 255, 0.14) 0%, rgba(229, 65, 41, 0) 58%, rgba(19, 52, 50, 0.18) 100%);
+}
+
+/* ═══════════════════════════════════════════════
    SCROLL INDICATOR
 ═══════════════════════════════════════════════ */
 @keyframes scroll-bounce {

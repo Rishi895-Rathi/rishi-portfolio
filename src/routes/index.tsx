@@ -5,6 +5,7 @@ import {
 } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Nucleus } from "@/components/portfolio/Nucleus";
+import { AchievementsPendulum } from "@/components/portfolio/AchievementsPendulum";
 import { AnimatedSection } from "@/components/portfolio/AnimatedSection";
 import { AnimatedCounter } from "@/components/portfolio/AnimatedCounter";
 import { timeline, learningRepos, certifications, links } from "@/components/portfolio/data";
@@ -461,54 +462,11 @@ function Portfolio() {
       </div>
 
       {/* ═══════════════════════════════════════
-          ACHIEVEMENTS — Vermilion bg · Bold numbers
+          ACHIEVEMENTS — Vermilion bg · Pendulum wipe
       ═══════════════════════════════════════ */}
-      <div style={{ background: "var(--vermilion)" }} id="achievements">
-        <div className="mx-auto max-w-7xl px-6 py-20 md:py-28">
-          <p className="label-sm mb-4" style={{ color: "var(--teal)" }}>Proof of work</p>
-          <div className="swiss-rule-vermilion mb-8" style={{ background: "var(--teal)" }} />
-          <h2 className="mb-16 font-display font-bold"
-            style={{ fontSize: "clamp(2rem, 5vw, 3.5rem)", color: "var(--cream-light)", letterSpacing: "-0.03em" }}>
-            Achievements
-          </h2>
-
-          <div className="grid gap-px" style={{ background: "rgba(19,52,50,0.2)" }}
-            /* 4-column strip */
-          >
-            {[
-              { emoji: "🦈", num: null, label: "Pull Shark", sub: "GitHub Achievement", href: links.github },
-              { emoji: "🏅", num: 6, label: "LeetCode Badges", sub: "_BAKI_HANMA_", href: links.leetcode },
-              { emoji: null, num: 16, label: "Public Repos", sub: "GitHub", href: links.github },
-              { emoji: null, num: 400, suffix: "+", label: "Problems Solved", sub: "LeetCode", href: links.leetcode },
-            ].map((item, i) => (
-              <a
-                key={i}
-                href={item.href}
-                target="_blank"
-                rel="noreferrer"
-                className="flex flex-col justify-between p-8 transition"
-                style={{ background: "var(--cream-light)", gridColumn: "span 1" }}
-                /* hover handled inline */
-                onMouseEnter={e => (e.currentTarget.style.background = "var(--teal)")}
-                onMouseLeave={e => (e.currentTarget.style.background = "var(--cream-light)")}
-              >
-                {item.emoji && <span className="text-4xl mb-2">{item.emoji}</span>}
-                {item.num !== null && item.num !== undefined && (
-                  <p className="stat-num">
-                    <AnimatedCounter target={item.num} suffix={item.suffix ?? ""} duration={2000} />
-                  </p>
-                )}
-                <div className="mt-auto pt-4">
-                  <p className="font-display font-bold text-lg" style={{ color: "var(--teal)" }}
-                    /* peer hover handled via JS above — text changes too */
-                  >{item.label}</p>
-                  <p className="font-mono text-xs mt-1" style={{ color: "rgba(19,52,50,0.45)" }}>{item.sub}</p>
-                </div>
-              </a>
-            ))}
-          </div>
-        </div>
-      </div>
+      <section style={{ background: "var(--vermilion)" }} id="achievements">
+        <AchievementsPendulum />
+      </section>
 
       {/* ═══════════════════════════════════════
           CONTACT — Cream bg · Minimal
