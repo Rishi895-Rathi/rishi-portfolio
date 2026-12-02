@@ -16,10 +16,10 @@ function Node({
           type="button"
           className={[
             "cursor-default whitespace-nowrap transition-all duration-200 focus:outline-none",
-            "font-mono text-[0.6rem] tracking-wide uppercase",
+            "font-mono text-[0.6875rem] tracking-wide uppercase",
             "border px-2.5 py-0.5",
             dim
-              ? "border-dashed border-[rgba(230,226,214,0.45)] text-[rgba(230,226,214,0.9)] bg-[var(--teal)] hover:border-[var(--vermilion)] hover:text-[var(--cream-light)]"
+              ? "border-dashed border-[rgba(19,52,50,0.4)] text-[var(--teal)] bg-[var(--cream)] hover:border-[var(--vermilion)] hover:text-[var(--vermilion)]"
               : "border-[rgba(230,226,214,0.35)] text-[var(--teal)] bg-[var(--cream-light)] hover:border-[var(--vermilion)] hover:text-[var(--vermilion)]",
           ].join(" ")}
         >
@@ -47,8 +47,8 @@ export function Nucleus() {
                 width: ring.radius * 2,
                 height: ring.radius * 2,
                 borderStyle: ring.dim ? "dashed" : "solid",
-                borderColor: ring.dim ? "rgba(230,226,214,0.45)" : "rgba(230,226,214,0.35)",
-                opacity: ring.dim ? 0.85 : 1,
+                borderColor: ring.dim ? "rgba(255,255,255,0.65)" : "rgba(255,255,255,0.75)",
+                opacity: 1,
               }}
             >
               <div
@@ -92,20 +92,17 @@ export function Nucleus() {
             className={[
               "border p-4",
               ring.dim
-                ? "border-dashed border-[rgba(230,226,214,0.3)] bg-[rgba(230,226,214,0.05)]"
-                : "border-[rgba(19,52,50,0.15)] bg-[var(--cream)]",
+                ? "border-dashed border-[rgba(19,52,50,0.35)] bg-[var(--cream)]"
+                : "border-[rgba(19,52,50,0.15)] bg-[var(--cream-light)]",
             ].join(" ")}
           >
-            <p className={[
-              "mb-3 flex items-center gap-2 font-mono text-xs tracking-[0.2em] uppercase",
-              ring.dim ? "text-[rgba(230,226,214,0.75)]" : "text-[rgba(19,52,50,0.65)]",
-            ].join(" ")}>
+            <p className="mb-3 flex items-center gap-2 font-mono text-xs tracking-[0.2em] text-[rgba(19,52,50,0.7)] uppercase">
               <span className="h-px w-4 bg-[var(--vermilion)] inline-block" />
               {ring.label}
             </p>
             <div className="flex flex-wrap gap-2">
               {ring.skills.map((s) => (
-                <span key={s} className={ring.dim ? "tech-tag-cream" : "tech-tag"}>{s}</span>
+                <span key={s} className="tech-tag">{s}</span>
               ))}
             </div>
           </div>
@@ -113,10 +110,10 @@ export function Nucleus() {
       </div>
 
       {/* Legend */}
-      <div className="mt-10 hidden flex-wrap justify-center gap-6 font-mono text-xs tracking-[0.15em] text-[rgba(230,226,214,0.75)] uppercase md:flex">
+      <div className="mt-10 hidden flex-wrap justify-center gap-6 font-mono text-xs tracking-[0.15em] text-[rgba(255,255,255,0.85)] uppercase md:flex">
         {rings.map((r) => (
           <span key={r.label} className="flex items-center gap-2">
-            <span className={["inline-block h-px w-5", r.dim ? "border-t border-dashed border-[rgba(230,226,214,0.6)]" : "bg-[var(--vermilion)]"].join(" ")} />
+            <span className={["inline-block h-px w-5", r.dim ? "border-t border-dashed border-[rgba(255,255,255,0.7)]" : "bg-[var(--vermilion)]"].join(" ")} />
             {r.label}
           </span>
         ))}

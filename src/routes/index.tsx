@@ -341,28 +341,28 @@ function Portfolio() {
                 className={idx === 0 ? "project-featured-block" : "project-secondary-block"}
               >
                 {/* Index */}
-                <span className="proj-index font-mono text-[0.6rem] tracking-[0.3em] uppercase">
+                <span className="proj-index font-mono text-xs tracking-[0.3em] uppercase">
                   0{idx + 1}
                 </span>
 
                 <div className="mt-4 flex flex-wrap items-start justify-between gap-2">
-                  <h3 className="proj-title font-display text-xl font-bold leading-tight" style={{ maxWidth: "32ch" }}>
+                  <h3 className="proj-title font-display text-2xl font-bold leading-tight" style={{ maxWidth: "32ch" }}>
                     {item.title}
                   </h3>
                 </div>
 
-                <p className={`mt-1 font-mono text-[0.6rem] tracking-widest uppercase ${idx === 0 ? "" : ""}`}
-                  style={{ color: idx === 0 ? "rgba(230,226,214,0.4)" : "rgba(19,52,50,0.4)" }}>
+                <p className="mt-2 font-mono text-xs tracking-widest uppercase"
+                  style={{ color: idx === 0 ? "rgba(230,226,214,0.65)" : "rgba(19,52,50,0.65)" }}>
                   {item.period} · {item.badge}
                 </p>
 
-                <p className="proj-desc mt-5 text-sm leading-relaxed" style={{ fontWeight: 300 }}>
+                <p className="proj-desc mt-5 text-base leading-relaxed" style={{ fontWeight: 400 }}>
                   {item.body}
                 </p>
 
                 {item.note && (
-                  <p className="mt-4 text-xs pl-3 leading-relaxed"
-                    style={{ borderLeft: `2px solid var(--vermilion)`, color: idx === 0 ? "rgba(230,226,214,0.6)" : "rgba(19,52,50,0.6)" }}>
+                  <p className="mt-4 text-sm pl-3 leading-relaxed"
+                    style={{ borderLeft: `2px solid var(--vermilion)`, color: idx === 0 ? "rgba(230,226,214,0.8)" : "rgba(19,52,50,0.75)" }}>
                     {item.note}
                   </p>
                 )}
@@ -376,16 +376,16 @@ function Portfolio() {
                 <div className="mt-6 flex flex-wrap gap-5">
                   {item.repo && (
                     <a href={item.repo} target="_blank" rel="noreferrer"
-                      className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-widest transition hover:gap-3"
+                      className="inline-flex items-center gap-1.5 font-mono text-sm uppercase tracking-widest transition hover:gap-3"
                       style={{ color: idx === 0 ? "var(--cream)" : "var(--teal)" }}>
-                      <Github className="h-3.5 w-3.5" /> Repo <ExternalLink className="h-3 w-3" />
+                      <Github className="h-4 w-4" /> Repo <ExternalLink className="h-3.5 w-3.5" />
                     </a>
                   )}
                   {item.link && (
                     <a href={item.link} target="_blank" rel="noreferrer"
-                      className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-widest transition hover:gap-3"
+                      className="inline-flex items-center gap-1.5 font-mono text-sm uppercase tracking-widest transition hover:gap-3"
                       style={{ color: "var(--vermilion)" }}>
-                      <ExternalLink className="h-3.5 w-3.5" /> Live
+                      <ExternalLink className="h-4 w-4" /> Live
                     </a>
                   )}
                 </div>
@@ -402,25 +402,25 @@ function Portfolio() {
                 className="group grid grid-cols-[2.5rem_1fr] gap-6 transition-all duration-250 hover:pl-5"
               >
                 {/* Number */}
-                <span className="font-mono text-[0.6rem] tracking-[0.3em] pt-1" style={{ color: "var(--vermilion)" }}>
+                <span className="font-mono text-xs font-semibold tracking-[0.3em] pt-1.5" style={{ color: "var(--vermilion)" }}>
                   0{idx + 3}
                 </span>
 
                 <div>
                   <div className="flex flex-wrap items-baseline justify-between gap-3">
-                    <h3 className="font-display text-lg font-bold" style={{ color: "var(--teal)" }}>
+                    <h3 className="font-display text-xl font-bold" style={{ color: "var(--teal)" }}>
                       {item.title}
                     </h3>
                     <div className="flex items-center gap-3">
-                      <span className="font-mono text-xs" style={{ color: "rgba(19,52,50,0.4)" }}>{item.period}</span>
-                      <span className="font-mono text-[0.55rem] tracking-widest uppercase border px-2 py-0.5"
-                        style={{ color: "rgba(19,52,50,0.5)", borderColor: "rgba(19,52,50,0.15)" }}>
+                      <span className="font-mono text-xs sm:text-sm" style={{ color: "rgba(19,52,50,0.65)" }}>{item.period}</span>
+                      <span className="font-mono text-xs tracking-widest uppercase border px-2.5 py-0.5"
+                        style={{ color: "rgba(19,52,50,0.7)", borderColor: "rgba(19,52,50,0.2)" }}>
                         {item.badge}
                       </span>
                     </div>
                   </div>
 
-                  <p className="mt-3 max-w-2xl text-sm leading-relaxed" style={{ color: "rgba(19,52,50,0.65)", fontWeight: 300 }}>
+                  <p className="mt-3 max-w-2xl text-base leading-relaxed" style={{ color: "rgba(19,52,50,0.8)", fontWeight: 400 }}>
                     {item.body}
                   </p>
 
@@ -430,9 +430,9 @@ function Portfolio() {
                     </div>
                     {item.repo && (
                       <a href={item.repo} target="_blank" rel="noreferrer"
-                        className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-widest transition hover:gap-3 ml-auto"
+                        className="inline-flex items-center gap-1.5 font-mono text-sm uppercase tracking-widest transition hover:gap-3 ml-auto"
                         style={{ color: "var(--teal)" }}>
-                        <Github className="h-3.5 w-3.5" /> Repo
+                        <Github className="h-4 w-4" /> Repo
                       </a>
                     )}
                   </div>
@@ -444,15 +444,15 @@ function Portfolio() {
           {/* Learning log */}
           <div className="mt-14 pt-10" style={{ borderTop: "1px solid rgba(19,52,50,0.1)" }}>
             <p className="label-sm mb-6">Learning log – in progress</p>
-            <ul className="space-y-3">
+            <ul className="space-y-3.5">
               {learningRepos.map((r) => (
-                <li key={r.name} className="flex flex-wrap items-center gap-x-3 text-sm">
+                <li key={r.name} className="flex flex-wrap items-center gap-x-3 text-base">
                   <a href={r.url} target="_blank" rel="noreferrer"
-                    className="social-link font-mono text-xs" style={{ color: "var(--vermilion)" }}>
+                    className="social-link font-mono text-sm sm:text-base font-medium" style={{ color: "var(--vermilion)" }}>
                     {r.name}
                   </a>
-                  <span style={{ color: "rgba(19,52,50,0.4)" }}>–</span>
-                  <span className="text-xs" style={{ color: "rgba(19,52,50,0.6)", fontWeight: 300 }}>{r.line}</span>
+                  <span style={{ color: "rgba(19,52,50,0.5)" }}>–</span>
+                  <span className="text-sm sm:text-base" style={{ color: "rgba(19,52,50,0.75)", fontWeight: 400 }}>{r.line}</span>
                 </li>
               ))}
             </ul>
