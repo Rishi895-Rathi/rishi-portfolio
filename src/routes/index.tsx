@@ -123,14 +123,14 @@ function Portfolio() {
 
               {/* Status */}
               <div className={`mb-8 transition-all duration-700 ${heroReady ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-2"}`}>
-                <span className="inline-flex items-center gap-2 font-mono text-[0.6rem] tracking-[0.3em] uppercase" style={{ color: "rgba(230,226,214,0.7)" }}>
-                  <span className="relative flex h-1.5 w-1.5">
+                <span className="inline-flex flex-wrap items-center gap-2 font-mono text-xs sm:text-sm tracking-[0.2em] uppercase" style={{ color: "#FFFFFF" }}>
+                  <span className="relative flex h-2 w-2">
                     <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
-                    <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                    <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
                   </span>
                   Open to backend roles
-                  <span style={{ color: "rgba(230,226,214,0.3)" }}>·</span>
-                  <MapPin className="h-3 w-3" /> Jaipur, India
+                  <span style={{ color: "rgba(255,255,255,0.75)" }}>·</span>
+                  <MapPin className="h-3.5 w-3.5" /> Jaipur, India
                 </span>
               </div>
 
@@ -206,7 +206,7 @@ function Portfolio() {
               <div className="portrait-frame">
                 <img
                   src={rishiPortrait}
-                  alt="Rishi Rathi — Java Backend Developer"
+                  alt="Rishi Rathi – Java Backend Developer"
                   fetchPriority="high"
                   className="relative block h-64 w-56 object-cover object-top sm:h-80 sm:w-72"
                   style={{
@@ -246,18 +246,18 @@ function Portfolio() {
               <h3 className="text-xl font-bold mb-1" style={{ color: "var(--teal)" }}>
                 B.Tech, Computer Science & Engineering
               </h3>
-              <p className="font-mono text-xs tracking-wide mb-1" style={{ color: "rgba(19,52,50,0.5)" }}>
+              <p className="font-mono text-xs tracking-wide mb-1" style={{ color: "rgba(19,52,50,0.6)" }}>
                 Arya College of Engineering · RTU, Jaipur · Aug 2023 – Jul 2027
               </p>
               <div className="swiss-rule my-6" />
-              <p className="text-base leading-relaxed" style={{ color: "rgba(19,52,50,0.7)", fontWeight: 300, maxWidth: "52ch" }}>
-                I spend most of my time in the backend — designing REST APIs, modelling relational
+              <p className="text-base leading-relaxed" style={{ color: "rgba(19,52,50,0.8)", fontWeight: 400, maxWidth: "52ch" }}>
+                I spend most of my time in the backend – designing REST APIs, modelling relational
                 data, and keeping services correct under concurrent load. Java and Spring Boot are
                 the core I build everything else around.
               </p>
-              <p className="text-base leading-relaxed mt-4" style={{ color: "rgba(19,52,50,0.7)", fontWeight: 300, maxWidth: "52ch" }}>
+              <p className="text-base leading-relaxed mt-4" style={{ color: "rgba(19,52,50,0.8)", fontWeight: 400, maxWidth: "52ch" }}>
                 Beyond code, I'm drawn to systems that are both technically sound and thoughtfully
-                designed. I believe good software tells a story — to users, to future maintainers,
+                designed. I believe good software tells a story – to users, to future maintainers,
                 and to the people it serves.
               </p>
             </div>
@@ -266,27 +266,27 @@ function Portfolio() {
             <div className="space-y-8">
               {/* CGPA */}
               <div className="skill-category">
-                <p className="label-sm mb-3">CGPA</p>
+                <p className="label-sm mb-3 text-sm">CGPA</p>
                 <p className="stat-num">
                   <AnimatedCounter target={9.12} duration={2000} />
                 </p>
-                <p className="font-mono text-xs mt-1" style={{ color: "rgba(19,52,50,0.4)" }}>/ 10.0 · Current</p>
+                <p className="font-mono text-sm mt-1.5" style={{ color: "rgba(19,52,50,0.7)" }}>/ 10.0 · Current</p>
               </div>
 
               {/* Location */}
               <div className="skill-category">
-                <p className="label-sm mb-3">Based in</p>
+                <p className="label-sm mb-3 text-sm">Based in</p>
                 <p className="text-2xl font-bold" style={{ color: "var(--teal)" }}>Jaipur</p>
-                <p className="font-mono text-xs mt-1" style={{ color: "rgba(19,52,50,0.4)" }}>Rajasthan, India</p>
+                <p className="font-mono text-sm mt-1.5" style={{ color: "rgba(19,52,50,0.7)" }}>Rajasthan, India</p>
               </div>
 
               {/* Status */}
               <div className="skill-category">
-                <p className="label-sm mb-3">Status</p>
-                <span className="inline-flex items-center gap-2 font-mono text-xs" style={{ color: "var(--teal)" }}>
-                  <span className="relative flex h-2 w-2">
+                <p className="label-sm mb-3 text-sm">Status</p>
+                <span className="inline-flex items-center gap-2.5 font-mono text-sm sm:text-base font-medium" style={{ color: "var(--teal)" }}>
+                  <span className="relative flex h-2.5 w-2.5">
                     <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-75" />
-                    <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
+                    <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500" />
                   </span>
                   Open to backend roles
                 </span>
@@ -310,17 +310,17 @@ function Portfolio() {
           >
             The Nucleus
           </h2>
-          <p className="-mt-10 mb-14 max-w-xl text-sm leading-relaxed" style={{ color: "rgba(230,226,214,0.65)", fontWeight: 300 }}>
-            Java sits at the core. Everything else orbits it in shells — hover to pause the orbit and inspect a node. The outer dashed shell is what I'm currently exploring.
+          <p className="-mt-10 mb-14 max-w-xl text-sm leading-relaxed" style={{ color: "rgba(230,226,214,0.85)", fontWeight: 400 }}>
+            Java sits at the core. Everything else orbits it in shells – hover to pause the orbit and inspect a node. The outer dashed shell is what I'm currently exploring.
           </p>
           <Nucleus />
 
           {/* Certifications — integrated into teal section */}
-          <div className="mt-20 pt-14" style={{ borderTop: "1px solid rgba(230,226,214,0.1)" }} id="certifications">
-            <p className="label-sm mb-6" style={{ color: "var(--vermilion)" }}>Credentials</p>
-            <div className="flex flex-wrap gap-2">
+          <div className="mt-20 pt-14" style={{ borderTop: "1px solid rgba(230,226,214,0.15)" }} id="certifications">
+            <p className="label-sm mb-6 text-sm" style={{ color: "var(--vermilion)" }}>Credentials</p>
+            <div className="flex flex-wrap gap-3">
               {certifications.map((c) => (
-                <span key={c} className="tech-tag-cream">{c}</span>
+                <span key={c} className="credential-tag">{c}</span>
               ))}
             </div>
           </div>
@@ -443,7 +443,7 @@ function Portfolio() {
 
           {/* Learning log */}
           <div className="mt-14 pt-10" style={{ borderTop: "1px solid rgba(19,52,50,0.1)" }}>
-            <p className="label-sm mb-6">Learning log — in progress</p>
+            <p className="label-sm mb-6">Learning log – in progress</p>
             <ul className="space-y-3">
               {learningRepos.map((r) => (
                 <li key={r.name} className="flex flex-wrap items-center gap-x-3 text-sm">
@@ -451,8 +451,8 @@ function Portfolio() {
                     className="social-link font-mono text-xs" style={{ color: "var(--vermilion)" }}>
                     {r.name}
                   </a>
-                  <span style={{ color: "rgba(19,52,50,0.2)" }}>—</span>
-                  <span className="text-xs" style={{ color: "rgba(19,52,50,0.5)", fontWeight: 300 }}>{r.line}</span>
+                  <span style={{ color: "rgba(19,52,50,0.4)" }}>–</span>
+                  <span className="text-xs" style={{ color: "rgba(19,52,50,0.6)", fontWeight: 300 }}>{r.line}</span>
                 </li>
               ))}
             </ul>
@@ -570,8 +570,8 @@ function Portfolio() {
               <button type="submit" className="btn-primary w-full justify-center">
                 Send message
               </button>
-              <p className="text-center font-mono text-[0.6rem]" style={{ color: "rgba(19,52,50,0.4)" }}>
-                Opens your mail client · <a href={`mailto:${links.email}`} className="hover:underline" style={{ color: "var(--vermilion)" }}>{links.email}</a>
+              <p className="text-center font-mono text-xs sm:text-sm" style={{ color: "rgba(19,52,50,0.75)" }}>
+                Opens your mail client · <a href={`mailto:${links.email}`} className="font-medium underline-offset-4 hover:underline" style={{ color: "var(--vermilion)" }}>{links.email}</a>
               </p>
             </form>
           </div>
@@ -590,10 +590,10 @@ function Portfolio() {
             <a href={resumePdf} download="RISHI_RATHI_RESUME.pdf" className="btn-hero-outline text-xs py-2 px-4">
               <Download className="h-3.5 w-3.5" /> Download Resume
             </a>
-            <div className="flex flex-wrap gap-4 text-xs font-mono" style={{ color: "rgba(230,226,214,0.4)" }}>
+            <div className="flex flex-wrap gap-4 text-xs font-mono" style={{ color: "rgba(230,226,214,0.65)" }}>
               <span>© {new Date().getFullYear()} Rishi Rathi</span>
               <span>·</span>
-              <span>Built with Java-shaped patience · 一期一会</span>
+              <span>Built with Java-shaped patience</span>
             </div>
           </div>
         </div>

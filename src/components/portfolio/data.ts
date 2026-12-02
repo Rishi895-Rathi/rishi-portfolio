@@ -66,10 +66,10 @@ export const timeline: TimelineItem[] = [
     link: "https://hospital-analysis-system.vercel.app",
   },
   {
-    title: "Email Automation Platform — Spring Boot Backend",
+    title: "Email Automation Platform – Spring Boot Backend",
     period: "Jan – Jul 2026",
     badge: "Backend Completed",
-    body: "Java Spring Boot backend that automates lead generation and outreach. It accepts seed inputs such as a company name, industry or business category, discovers similar companies across multiple online sources, extracts relevant contact information and automates personalized email communication — streamlining prospect discovery, data aggregation and outreach at scale.",
+    body: "Java Spring Boot backend that automates lead generation and outreach. It accepts seed inputs such as a company name, industry or business category, discovers similar companies across multiple online sources, extracts relevant contact information and automates personalized email communication – streamlining prospect discovery, data aggregation and outreach at scale.",
     note: "Backend is fully complete and operational (requires your own API keys). The frontend is currently a work in progress.",
     stack: ["Java", "Spring Boot", "PostgreSQL", "Docker", "Outreach AI", "Prospeo AI"],
     repo: "https://github.com/Rishi895-Rathi/Email-automation",
@@ -90,7 +90,7 @@ export const timeline: TimelineItem[] = [
     stack: ["Java", "Spring Boot", "Open Source"],
   },
   {
-    title: "Backend Internship — Currency Converter",
+    title: "Backend Internship – Currency Converter",
     period: "Summer 2025",
     badge: "Learning project",
     body: "Desktop currency conversion application built with Java Swing that pulls real-time exchange rates from external currency APIs, letting users convert between multiple currencies instantly through an intuitive interface.",
@@ -98,7 +98,7 @@ export const timeline: TimelineItem[] = [
     repo: "https://github.com/Rishi895-Rathi/currencyconverter",
   },
   {
-    title: "Java Backend Internship — School Management System",
+    title: "Java Backend Internship – School Management System",
     period: "Summer 2025",
     badge: "Professional experience",
     body: "Built a School Management System using Java with database integration to manage students, teachers and academic records. Implemented CRUD operations and structured data management to simplify administrative workflows and improve record accessibility.",
@@ -106,22 +106,22 @@ export const timeline: TimelineItem[] = [
     repo: "https://github.com/Rishi895-Rathi/schl_management_db",
   },
   {
-    title: "SEO Intern — Single Tap",
+    title: "SEO Intern – Single Tap",
     period: "23 Sep 2024 – 22 Nov 2024",
     badge: "Professional experience",
-    body: "Worked on off-page SEO for client websites — link building and other off-page optimization activities to improve search visibility and domain authority.",
+    body: "Worked on off-page SEO for client websites – link building and other off-page optimization activities to improve search visibility and domain authority.",
     stack: ["SEO"],
   },
   {
     title: "Snake Game",
     period: "2024",
     badge: "Learning project",
-    body: "Java Swing game with real-time keyboard controls, collision detection, score tracking, dynamic snake growth and game-over handling — built around event-driven mechanics and object-oriented design.",
+    body: "Java Swing game with real-time keyboard controls, collision detection, score tracking, dynamic snake growth and game-over handling – built around event-driven mechanics and object-oriented design.",
     stack: ["Java", "Swing"],
     repo: "https://github.com/Rishi895-Rathi/snake-game-",
   },
   {
-    title: "Hangman Game — Python Internship",
+    title: "Hangman Game – Python Internship",
     period: "Summer 2023",
     badge: "Learning project",
     body: "Python Hangman game with random word selection, input validation, attempt tracking and interactive gameplay, built to strengthen core game logic, string manipulation and problem-solving fundamentals.",
@@ -152,7 +152,7 @@ export const certifications = [
   "C",
   "PostgreSQL",
   "MongoDB",
-  "Forage — Software Engineering Job Simulation",
+  "Forage – Software Engineering Job Simulation",
   "Generative AI (LinkedIn Learning)",
 ];
 
